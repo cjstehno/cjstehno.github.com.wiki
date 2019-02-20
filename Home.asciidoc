@@ -1,0 +1,1 @@
+I have decided to clean out and shutdown my blog. The original CoffeaElectronica.com content can still be found in its https://github.com/cjstehno/coffeaelectronica[GitHub Repo], where all of the posts will be archived. This wiki will contain a subset of the more interesting/useful posts with updates along with any new content I create.
